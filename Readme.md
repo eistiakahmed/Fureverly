@@ -120,3 +120,11 @@ npm install
 📩 **Email:** eistiakahmedmeraj@gmail.com  
 
 ---
+
+
+
+### 💻 Project Repository & Live Demo
+
+**🔗 Live URL:** [Fureverly](https://fureverly.netlify.app/)
+* **Fureverly Frontend:** [https://github.com/eistiakahmed/Fureverly.git](https://github.com/eistiakahmed/Fureverly.git)
+* **Fureverly Backend:** [https://fureverly-server.vercel.app/](https://fureverly-server.vercel.app/)
